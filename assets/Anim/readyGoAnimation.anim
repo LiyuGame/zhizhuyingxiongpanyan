@@ -1,0 +1,171 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "readyGoAnimation",
+  "_objFlags": 0,
+  "_rawFiles": null,
+  "_duration": 1.1833333333333333,
+  "sample": 60,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "props": {
+      "scaleX": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 0.16666666666666666,
+          "value": 1.3
+        },
+        {
+          "frame": 0.25,
+          "value": 0.9
+        },
+        {
+          "frame": 0.3333333333333333,
+          "value": 1.1
+        },
+        {
+          "frame": 0.4166666666666667,
+          "value": 1
+        },
+        {
+          "frame": 0.5,
+          "value": 1
+        },
+        {
+          "frame": 0.6666666666666666,
+          "value": 0.5
+        },
+        {
+          "frame": 0.7666666666666667,
+          "value": 1.3
+        },
+        {
+          "frame": 0.85,
+          "value": 1
+        },
+        {
+          "frame": 1.0166666666666666,
+          "value": 1
+        },
+        {
+          "frame": 1.1166666666666667,
+          "value": 1.3
+        },
+        {
+          "frame": 1.1833333333333333,
+          "value": 0
+        }
+      ],
+      "scaleY": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 0.16666666666666666,
+          "value": 1.3
+        },
+        {
+          "frame": 0.25,
+          "value": 0.9
+        },
+        {
+          "frame": 0.3333333333333333,
+          "value": 1.1
+        },
+        {
+          "frame": 0.4166666666666667,
+          "value": 1
+        },
+        {
+          "frame": 0.5,
+          "value": 1
+        },
+        {
+          "frame": 0.6666666666666666,
+          "value": 0.5
+        },
+        {
+          "frame": 0.7666666666666667,
+          "value": 1.3
+        },
+        {
+          "frame": 0.85,
+          "value": 1
+        },
+        {
+          "frame": 1.0166666666666666,
+          "value": 1
+        },
+        {
+          "frame": 1.1166666666666667,
+          "value": 1.3
+        },
+        {
+          "frame": 1.1833333333333333,
+          "value": 0
+        }
+      ],
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 0.16666666666666666,
+          "value": 255
+        },
+        {
+          "frame": 0.6,
+          "value": 255
+        },
+        {
+          "frame": 0.6666666666666666,
+          "value": 0
+        },
+        {
+          "frame": 0.7333333333333333,
+          "value": 255
+        },
+        {
+          "frame": 1.1166666666666667,
+          "value": 255
+        },
+        {
+          "frame": 1.1833333333333333,
+          "value": 0
+        }
+      ]
+    },
+    "comps": {
+      "cc.Sprite": {
+        "spriteFrame": [
+          {
+            "frame": 0,
+            "value": {
+              "__uuid__": "64d42bb0-6a44-4881-a2e6-c592e414f527"
+            }
+          },
+          {
+            "frame": 0.6666666666666666,
+            "value": {
+              "__uuid__": "17619f09-45b1-4e93-b487-5676aaea8b4c"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "events": [
+    {
+      "frame": 1.1833333333333333,
+      "func": "onAnimCompleted",
+      "params": [
+        "readygo"
+      ]
+    }
+  ]
+}

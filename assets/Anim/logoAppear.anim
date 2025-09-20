@@ -1,0 +1,87 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "logoAppear",
+  "_objFlags": 0,
+  "_rawFiles": null,
+  "_duration": 0.3333333333333333,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "props": {
+      "scaleX": [
+        {
+          "frame": 0,
+          "value": 1.5
+        },
+        {
+          "frame": 0.16666666666666666,
+          "value": 1
+        },
+        {
+          "frame": 0.26666666666666666,
+          "value": 1.01
+        },
+        {
+          "frame": 0.3333333333333333,
+          "value": 1
+        }
+      ],
+      "scaleY": [
+        {
+          "frame": 0,
+          "value": 1.5
+        },
+        {
+          "frame": 0.16666666666666666,
+          "value": 1
+        },
+        {
+          "frame": 0.26666666666666666,
+          "value": 1.01
+        },
+        {
+          "frame": 0.3333333333333333,
+          "value": 1
+        }
+      ],
+      "y": [
+        {
+          "frame": 0,
+          "value": 530
+        },
+        {
+          "frame": 0.16666666666666666,
+          "value": 352
+        },
+        {
+          "frame": 0.26666666666666666,
+          "value": 380
+        },
+        {
+          "frame": 0.3333333333333333,
+          "value": 379
+        }
+      ],
+      "opacity": [
+        {
+          "frame": 0,
+          "value": 0
+        },
+        {
+          "frame": 0.1,
+          "value": 255
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "frame": 0.13333333333333333,
+      "func": "onAnimCompleted",
+      "params": [
+        "smoke"
+      ]
+    }
+  ]
+}

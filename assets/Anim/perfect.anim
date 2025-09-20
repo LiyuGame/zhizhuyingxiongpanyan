@@ -1,0 +1,131 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "perfect",
+  "_objFlags": 0,
+  "_rawFiles": null,
+  "_duration": 1.1666666666666667,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "paths": {
+      "text": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": 255
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": 0
+            }
+          ],
+          "y": [
+            {
+              "frame": 0,
+              "value": 72
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": 108
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 120
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 120
+            },
+            {
+              "frame": 1.1666666666666667,
+              "value": 140
+            }
+          ],
+          "x": [
+            {
+              "frame": 0,
+              "value": -16
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": -18
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": -20
+            }
+          ]
+        }
+      },
+      "blow": {
+        "props": {
+          "opacity": [
+            {
+              "frame": 0,
+              "value": 0
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": 255
+            },
+            {
+              "frame": 0.16666666666666666,
+              "value": 255
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": 0
+            }
+          ],
+          "scaleX": [
+            {
+              "frame": 0,
+              "value": 0.5
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": 1.5
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": 1
+            }
+          ],
+          "scaleY": [
+            {
+              "frame": 0,
+              "value": 0.5
+            },
+            {
+              "frame": 0.06666666666666667,
+              "value": 1.5
+            },
+            {
+              "frame": 0.26666666666666666,
+              "value": 1
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": [
+    {
+      "frame": 1.1666666666666667,
+      "func": "onAnimCompleted",
+      "params": [
+        "perfect"
+      ]
+    }
+  ]
+}

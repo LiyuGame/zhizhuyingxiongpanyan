@@ -1,0 +1,87 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "guide_pointer",
+  "_objFlags": 0,
+  "_rawFiles": null,
+  "_duration": 0.5,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 2,
+  "curveData": {
+    "paths": {
+      "p1": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": -50
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": -60
+            },
+            {
+              "frame": 0.5,
+              "value": -50
+            }
+          ]
+        }
+      },
+      "p2": {
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": 50
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 60
+            },
+            {
+              "frame": 0.5,
+              "value": 50
+            }
+          ]
+        }
+      },
+      "p3": {
+        "props": {
+          "x": [
+            {
+              "frame": 0,
+              "value": 50
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": 60
+            },
+            {
+              "frame": 0.5,
+              "value": 50
+            }
+          ]
+        }
+      },
+      "p4": {
+        "props": {
+          "y": [
+            {
+              "frame": 0,
+              "value": -50
+            },
+            {
+              "frame": 0.3333333333333333,
+              "value": -60
+            },
+            {
+              "frame": 0.5,
+              "value": -50
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}

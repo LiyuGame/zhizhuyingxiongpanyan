@@ -1,0 +1,38 @@
+{
+  "ver": "2.3.7",
+  "uuid": "0f199d8e-e037-4d7c-941c-51f2ed4a8407",
+  "importer": "texture",
+  "type": "sprite",
+  "wrapMode": "clamp",
+  "filterMode": "bilinear",
+  "premultiplyAlpha": false,
+  "genMipmaps": false,
+  "packable": true,
+  "width": 110,
+  "height": 110,
+  "platformSettings": {},
+  "subMetas": {
+    "stone_crackbg": {
+      "ver": "1.0.6",
+      "uuid": "72e7c175-7aa7-4ecf-aa38-9ae4c4e60cb1",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "0f199d8e-e037-4d7c-941c-51f2ed4a8407",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": -1,
+      "trimX": 0,
+      "trimY": 2,
+      "width": 110,
+      "height": 108,
+      "rawWidth": 110,
+      "rawHeight": 110,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "subMetas": {}
+    }
+  }
+}

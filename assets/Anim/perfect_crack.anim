@@ -1,0 +1,284 @@
+{
+  "__type__": "cc.AnimationClip",
+  "_name": "perfect_crack",
+  "_objFlags": 0,
+  "_rawFiles": null,
+  "_duration": 1.2,
+  "sample": 30,
+  "speed": 1,
+  "wrapMode": 1,
+  "curveData": {
+    "props": {},
+    "paths": {
+      "crack": {
+        "props": {
+          "scaleX": [
+            {
+              "frame": 0.2,
+              "value": 0.1
+            },
+            {
+              "frame": 0.23333333333333334,
+              "value": 0.4
+            },
+            {
+              "frame": 0.3,
+              "value": 0.95
+            },
+            {
+              "frame": 0.5,
+              "value": 1
+            }
+          ],
+          "scaleY": [
+            {
+              "frame": 0.2,
+              "value": 0.1
+            },
+            {
+              "frame": 0.23333333333333334,
+              "value": 0.4
+            },
+            {
+              "frame": 0.3,
+              "value": 0.95
+            },
+            {
+              "frame": 0.5,
+              "value": 1
+            }
+          ]
+        }
+      },
+      "chip1": {
+        "props": {
+          "x": [
+            {
+              "frame": 0.7,
+              "value": -89
+            }
+          ],
+          "y": [
+            {
+              "frame": 0.7,
+              "value": -5
+            },
+            {
+              "frame": 0.8666666666666667,
+              "value": -25
+            },
+            {
+              "frame": 1.0333333333333334,
+              "value": -65
+            },
+            {
+              "frame": 1.2,
+              "value": -145
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.6666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 0.7,
+              "value": 255
+            },
+            {
+              "frame": 1.1,
+              "value": 255
+            },
+            {
+              "frame": 1.2,
+              "value": 0
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.6666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 1.2,
+              "value": -180
+            }
+          ]
+        }
+      },
+      "chip2": {
+        "props": {
+          "x": [
+            {
+              "frame": 0.3,
+              "value": -25
+            },
+            {
+              "frame": 0.8,
+              "value": -25
+            }
+          ],
+          "y": [
+            {
+              "frame": 0.3,
+              "value": -50
+            },
+            {
+              "frame": 0.4666666666666667,
+              "value": -80
+            },
+            {
+              "frame": 0.6333333333333333,
+              "value": -140
+            },
+            {
+              "frame": 0.8,
+              "value": -200
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.26666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 0.3,
+              "value": 255
+            },
+            {
+              "frame": 0.7,
+              "value": 255
+            },
+            {
+              "frame": 0.8,
+              "value": 0
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.26666666666666666,
+              "value": 0
+            },
+            {
+              "frame": 0.8,
+              "value": -350
+            }
+          ]
+        }
+      },
+      "chip3": {
+        "props": {
+          "x": [
+            {
+              "frame": 0.5333333333333333,
+              "value": 61
+            }
+          ],
+          "y": [
+            {
+              "frame": 0.5333333333333333,
+              "value": 54
+            },
+            {
+              "frame": 0.7,
+              "value": 26
+            },
+            {
+              "frame": 0.8666666666666667,
+              "value": -14
+            },
+            {
+              "frame": 1.0333333333333334,
+              "value": -94
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.5,
+              "value": 0
+            },
+            {
+              "frame": 0.5333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 0.9333333333333333,
+              "value": 255
+            },
+            {
+              "frame": 1.0333333333333334,
+              "value": 0
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.5,
+              "value": 0
+            },
+            {
+              "frame": 1.0333333333333334,
+              "value": -350
+            }
+          ]
+        }
+      },
+      "chip4": {
+        "props": {
+          "x": [
+            {
+              "frame": 0.43333333333333335,
+              "value": 62
+            }
+          ],
+          "y": [
+            {
+              "frame": 0.43333333333333335,
+              "value": -35
+            },
+            {
+              "frame": 0.6,
+              "value": -55
+            },
+            {
+              "frame": 0.7666666666666667,
+              "value": -100
+            },
+            {
+              "frame": 0.9333333333333333,
+              "value": -200
+            }
+          ],
+          "opacity": [
+            {
+              "frame": 0.4,
+              "value": 0
+            },
+            {
+              "frame": 0.43333333333333335,
+              "value": 255
+            },
+            {
+              "frame": 0.8333333333333334,
+              "value": 255
+            },
+            {
+              "frame": 0.9333333333333333,
+              "value": 0
+            }
+          ],
+          "angle": [
+            {
+              "frame": 0.4,
+              "value": 0
+            },
+            {
+              "frame": 0.9333333333333333,
+              "value": -350
+            }
+          ]
+        }
+      }
+    }
+  },
+  "events": []
+}
